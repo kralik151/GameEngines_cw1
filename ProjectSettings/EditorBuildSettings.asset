@@ -4,6 +4,12 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Unity Essentials/Scenes/mainMenu.unity
+    guid: 2a203efbeb81b8f4f99f828366966d7f
+  - enabled: 1
+    path: Assets/_Unity Essentials/Scenes/cw1.unity
+    guid: be068436132784848bf98e188a378301
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 4419d82f33d36e848b3ed5af4c8da37e, type: 3}

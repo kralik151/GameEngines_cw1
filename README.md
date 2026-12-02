@@ -1,4 +1,4 @@
-\# Game Engines Coursework 1
+# Game Engines Coursework 1
 
 
 
@@ -6,13 +6,13 @@ This is my entire coursework 1 for Game Engines. It's a 3D Unity game set in a h
 
 
 
-\# Unity version
+# Unity version
 
 &#x20;- 6000.6.4f1
 
 
 
-\# Controls
+# Controls
 
 W, S - move forward and backwards
 

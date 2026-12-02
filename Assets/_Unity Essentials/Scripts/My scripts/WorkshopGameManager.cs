@@ -249,4 +249,8 @@ public class WorkshopGameManager : MonoBehaviour
         if (missTone != null) Destroy(missTone);
         if (testTone != null) Destroy(testTone);
     }
+    public void CatchPlayer()
+    {
+        RegisterMiss("Caught by Vacuum");
+    }
 }
